@@ -1,0 +1,20 @@
+.all{
+    background-color: rgba(240, 248, 255, 0.932);
+   /* // margin-left: 10px; */
+    padding :20px;
+    display: inline-block;
+    border-radius: 20px;
+    /* display: flex;
+    gap:10px; */
+    
+}
+body{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+/* .all:hover{
+    transform: scale(1.2);
+} */
+.msg{
+    background-color: aquamarine;
+}
